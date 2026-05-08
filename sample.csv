@@ -1,0 +1,9 @@
+id,name,email,signup_date,active,balance,note
+1,Alice Suzuki,alice@example.com,2024-01-15,true,1280.50,"first 10 customers"
+2,Bob Tanaka,bob@example.com,2024-02-03,true,42.00,
+3,Carol Yamada,carol@example.com,2024-02-20,false,0.00,"churned, refunded"
+4,Dave Kim,dave@example.com,2024-03-12,true,9999.99,"VIP, do not email"
+5,Eve Sato,eve@example.com,2024-04-30,true,18.20,
+6,Frank Mori,frank@example.com,2024-05-11,false,0.00,bounced
+7,Grace Lee,grace@example.com,2024-06-25,true,512.00,
+8,Hideki Nakamura,hideki@example.com,2024-07-09,true,73.55,referred by #4

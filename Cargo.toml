@@ -1,0 +1,25 @@
+[package]
+name = "csv-peek"
+version = "0.1.0"
+edition = "2021"
+description = "Pretty-print CSV files in the terminal — RFC 4180-conformant parser, type inference per column, ANSI color, box-drawing alignment. Single clap dep, hand-rolled everything else."
+license = "MIT"
+
+[[bin]]
+name = "csv-peek"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+
+[dev-dependencies]
+assert_cmd = "2"
+predicates = "3"
+tempfile = "3"
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
+opt-level = "z"
+panic = "abort"
