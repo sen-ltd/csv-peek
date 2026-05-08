@@ -100,3 +100,10 @@ cargo test
 ## License
 
 MIT — see [LICENSE](./LICENSE).
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://qiita.com/sen-ltd/items/b7b99702247242bee0c3
+- 📝 dev.to: https://dev.to/sendotltd/csv-peek-a-700-line-rust-cli-that-pretty-prints-csv-in-the-terminal-with-a-hand-rolled-rfc-4180-hcb
+<!-- /sen-publish:links -->
